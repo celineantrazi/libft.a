@@ -6,22 +6,22 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 15:54:18 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/10 07:16:43 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/26 08:38:33 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_isalpha(int c)
 {
-	if (c < 97 || c > 122)
-		return (0);
-	else
+	if ((c > 64 && c < 91) || (c < 96 && c < 123))
 		return (1);
+	else
+		return (0);
 }
 
-int main ()
-{
-	char c = 'z';
-	printf("%d", ft_isalpha(c));
-}
+// int main ()
+// {
+// 	char c = 'z';
+// 	printf("%d", ft_isalpha(c));
+// }

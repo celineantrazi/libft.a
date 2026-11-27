@@ -6,9 +6,11 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 07:17:26 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/17 08:28:30 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/26 08:38:52 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {

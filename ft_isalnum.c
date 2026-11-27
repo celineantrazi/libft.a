@@ -6,13 +6,15 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 07:22:21 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/17 08:28:11 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/26 08:40:04 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_isalnum(int c)
 {
-	if ((c >= 97 && c <= 122) || (c >= 0 && c <= 9))
+	if (ft_isalpha(c) || ft_isdigit(c))
 		return (1);
 	else
 		return (0);

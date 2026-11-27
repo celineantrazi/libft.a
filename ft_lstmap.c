@@ -1,0 +1,36 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstmap.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/26 07:26:13 by cantrazi          #+#    #+#             */
+/*   Updated: 2026/11/26 17:17:17 by cantrazi         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
+{
+	t_list	*t;
+	t_list	*h;
+	void	*data;
+
+	h = malloc(sizeof(t_list));
+	while (lst->next != NULL)
+	{
+		data = f(t->content);
+		t = ft_lstnew(data);
+		if (!t)
+		{
+			del(data);
+			ft_lstclear(&lst, del);
+			return (NULL);
+		}
+		ft_lstadd_back(&h, t);
+		t = t->next;
+		lst = lst->next;
+	}
+}

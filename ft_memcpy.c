@@ -6,21 +6,20 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 13:05:58 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/11 10:34:13 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/27 08:46:55 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	const char	*s;
-	char	*d;
-	size_t	i;
+	const unsigned char	*s;
+	unsigned char		*d;
+	size_t				i;
 
-	s = src;
-	d = dest;
+	s = (unsigned char *)src;
+	d = (unsigned char *)dest;
 	i = 0;
 	while (i < n)
 	{
@@ -30,11 +29,10 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	return (d);
 }
 
-int main ()
-{
-	char s[] = "hello";
-	char d[] = "hello";
-	char *r = ft_memcpy(d, s, 10);
-	printf("%s", r);
-
-}
+// int main ()
+// {
+// 	char s[] = "bonjour";
+// 	char d[] = "hello";
+// 	char *r = ft_memcpy(d, s, 6);
+// 	printf("%s", r);
+// }

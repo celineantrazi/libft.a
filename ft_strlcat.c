@@ -6,12 +6,11 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 07:31:52 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/17 09:03:59 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/27 11:41:08 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
@@ -36,5 +35,5 @@ int main ()
 {
 	char d[] = "hello";
 	char s[] = "hi";
-	printf("%ld", ft_strlcat(d, s, 1));
+	printf("%ld", ft_strlcat(d, s, 10));
 }

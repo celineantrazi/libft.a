@@ -6,7 +6,7 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 08:44:19 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/19 14:09:03 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/25 12:27:44 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,12 +25,12 @@ t_list	*ft_lstnew(void *content)
 	return (t);
 }
 
-int main (void)
-{
-	int n;
-	n = 3;
+// int main (void)
+// {
+// 	int n;
+// 	n = 3;
 
-	t_list *t;
-	t = ft_lstnew(&n);
-	printf("%p", (int *)t->content);
-}
+// 	t_list *t;
+// 	t = ft_lstnew(&n);
+// 	printf("%d", * (int *)t->content);
+// }

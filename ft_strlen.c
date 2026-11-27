@@ -6,11 +6,11 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 08:18:09 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/17 08:28:45 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/26 08:42:06 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_strlen(const char *s)
 {
@@ -24,8 +24,8 @@ int	ft_strlen(const char *s)
 	return (i);
 }
 
-int main ()
-{
-	char *s = " ";
-	printf("%d", ft_strlen(s));
-}
+// int main ()
+// {
+// 	char *s = " ";
+// 	printf("%d", ft_strlen(s));
+// }

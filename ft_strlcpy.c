@@ -6,12 +6,11 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:00:08 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/11 14:57:55 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/27 09:49:54 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
@@ -22,6 +21,8 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	j = 0;
 	while (src[j])
 		j++;
+	if (size == 0)
+		return (j);
 	while (src[i] && i < size - 1)
 	{
 		dst[i] = src[i];
@@ -31,10 +32,10 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	return (j);
 }
 
-int main ()
-{
-	char s[] = "hello";
-	char d[] = "h";
-	printf("%zu\n", ft_strlcpy(d, s, 3));
-	printf("%s",d);
-}
+// int main ()
+// {
+// 	char s[] = "hello";
+// 	char d[] = "h";
+// 	printf("%zu\n", ft_strlcpy(d, s, 3));
+// 	printf("%s",d);
+// }

@@ -6,9 +6,11 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 07:27:40 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/10 08:13:10 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/11/26 08:40:33 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isascii(int c)
 {
