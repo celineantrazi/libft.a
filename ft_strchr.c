@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 char	*ft_strchr(const char *s, int c)
 {
@@ -19,17 +19,18 @@ char	*ft_strchr(const char *s, int c)
 	i = 0;
 	while (s[i])
 	{
-		if (s[i] == c)
+		if (s[i] == (char)c)
 			return ((char *)&s[i]);
 		i ++;
 	}
-	return ('\0');
+	if ((char)c == '\0')
+		return ((char *)&s[i]);
+	return (NULL);
 }
 
-int main ()
-{
-	char c = 'c';
-	char s[] = "helloco";
-	printf("%s", ft_strchr(s, c));
-
-}
+// int main ()
+// {
+// 	char c = '\0';
+// 	char s[] = "helloco";
+// 	printf("%s", ft_strchr(s, c));
+// }

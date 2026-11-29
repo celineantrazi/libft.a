@@ -10,38 +10,37 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-#include <stdio.h>
+#include "libft.h"
 
 char	*ft_strdup(const char *s)
 {
 	int		i;
+	int		s_len;
 	char	*a;
 
 	i = 0;
-	while (s[i])
-		i ++;
-	a = malloc(i * 1);
-	if (a == '\0')
-		return ('\0');
-	i = 0;
+	s_len = ft_strlen(s);
+	a = malloc(s_len + 1);
+	if (a == NULL)
+		return (NULL);
 	while (s[i])
 	{
 		a[i] = s[i];
 		i ++;
 	}
+	a[i] = '\0';
 	return (a);
 }
 
-int main (void)
-{
-	char s1[] = "hello";
-	char *s = ft_strdup(s1);
-	int i = 0;
-	while (i < 5)
-	{
-		printf("%c", s[i]);
-		i ++;
-	}
-	free (s);
-}
+// int main (void)
+// {
+// 	char s1[] = "hello";
+// 	char *s = ft_strdup(s1);
+// 	int i = 0;
+// 	while (i < 5)
+// 	{
+// 		printf("%c", s[i]);
+// 		i ++;
+// 	}
+// 	free (s);
+// }

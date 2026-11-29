@@ -10,28 +10,27 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
-int ft_strncmp(const char *s1, const char *s2, size_t n)
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
-	while (s1[i] && s2[i] && i < n)
+	while (i < n)
 	{
-		if (s1[i] != s2[i])
-
-			return (s1[i] - s2[i]);
-		else
-			i++;
+		if ((unsigned char)s1[i] != (unsigned char)s2[i])
+			return ((unsigned char)s1[i] - (unsigned char)s2[i]);
+		if (s1[i] == '\0')
+			break ;
+		i++;
 	}
 	return (0);
 }
 
-int main()
-{
-	char s1[] = "apple";
-	char s2[] = "apple";
-	printf("%d", ft_strncmp(s1, s2, 3));
-}
+// int main()
+// {
+// 	char s1[] = "Öapple";
+// 	char s2[] = "apple1";
+// 	printf("%d", ft_strncmp(s1, s2, 100));
+// }

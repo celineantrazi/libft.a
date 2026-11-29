@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_toupper(int c)
 {
@@ -20,14 +20,12 @@ int	ft_toupper(int c)
 		return (c);
 }
 
-int main ()
-{
-	int a = 7;
-	printf("%d", a);
-	printf("%d", ft_toupper(a));
-	int b = ft_toupper(a);
-	char c = (char)b;
-	printf("%c", c);
-
-
-}
+// int main ()
+// {
+// 	int a = 7;
+// 	printf("%d", a);
+// 	printf("%d", ft_toupper(a));
+// 	int b = ft_toupper(a);
+// 	char c = (char)b;
+// 	printf("%c", c);
+// }

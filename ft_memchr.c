@@ -10,27 +10,26 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t		i;
-	const char	*str;
+	size_t				i;
+	const unsigned char	*str;
 
 	i = 0;
-	str = s;
+	str = (const unsigned char *)s;
 	while (i < n)
 	{
-		if (str[i] == c)
-			return ((char *)&str[i]);
+		if (str[i] == (unsigned char)c)
+			return ((void *)&str[i]);
 		i ++;
 	}
-	return ('\0');
+	return (NULL);
 }
 
-int main ()
-{
-	char *s = "HELLO";
-	printf("%s", (char *)ft_memchr(s, 'L', 4));
-}
+// int main ()
+// {
+// 	char *s = "HELLO";
+// 	printf("%s", (char *)ft_memchr(s, 'l', 4));
+// }

@@ -10,9 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdlib.h>
-#include <stdio.h>
+#include "libft.h"
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
@@ -20,12 +18,12 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	size_t	i;
 
 	if (nmemb == 0 || size == 0)
-		return ('\0');
+		return (NULL);
 	array = malloc(nmemb * size);
-	if (array == '\0')
-		return ('\0');
+	if (array == NULL)
+		return (NULL);
 	i = 0;
-	while (i < nmemb)
+	while (i < nmemb * size)
 	{
 		array[i] = '\0';
 		i ++;
@@ -33,14 +31,14 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	return (array);
 }
 
-int main ()
-{
-	char *s = ft_calloc(10, 4);
-	int i = 0;
-	while (i < 10)
-	{
-		printf("%d\t", s[i]);
-		i ++;
-	}
-	free (s);
-}
+// int main ()
+// {
+// 	char *s = ft_calloc(10, sizeof(int));
+// 	int i = 0;
+// 	while (i < 40)
+// 	{
+// 		printf("%d\t", s[i]);
+// 		i ++;
+// 	}
+// 	free (s);
+// }

@@ -10,46 +10,35 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
-#include <stdio.h>
+#include "libft.h"
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
-	size_t	size_little;
-	size_t	index;
 
 	i = 0;
-	j = 0;
-	size_little = 0;
 	if (!little || little[0] == '\0')
-		return (big);
-	while (little[size_little])
-		size_little++;
-	while (big[i] && little[j] && i < len)
+		return ((char *)big);
+	while (big[i] && i < len)
 	{
-		if (big[i] == little[j])
-		{
-			index = i;
+		j = 0;
+		while (little[j] && i + j < len
+			&& big[i + j] == little[j])
 			j++;
-		}
-		else
-			j = 0;
+		if (little[j] == '\0')
+			return ((char *)&big[i]);
 		i++;
 	}
-	if (j == 0)
-		return (NULL);
-	return (char *)(&(big[index]));
+	return (NULL);
 }
 
-int main()
-{
-	const char *largestring = "Bar Baz";
-	const char *smallstring = "Baz";
-	char *ptr;
+// int main()
+// {
+// 	const char *largestring = "Bar Baz";
+// 	const char *smallstring = "Baz";
+// 	char *ptr;
 
-	ptr = strnstr(largestring, smallstring, 80);
-	printf("%s", ptr);
-}
+// 	ptr = ft_strnstr(largestring, smallstring, 6);
+// 	printf("%s", ptr);
+// }

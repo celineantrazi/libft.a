@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_atoi(const char *str)
 {
@@ -24,7 +24,7 @@ int	ft_atoi(const char *str)
 	while (str[i] == ' ' || str[i] == '\f' || str[i] == '\r'
 		|| str[i] == '\n' || str[i] == '\t' || str[i] == '\v')
 		i++;
-	while (str[i] == '+' || str[i] == '-')
+	if (str[i] == '+' || str[i] == '-')
 	{
 		if (str[i] == '-')
 			sign = -1;
@@ -39,8 +39,8 @@ int	ft_atoi(const char *str)
 	return ((int)(result * sign));
 }
 
-int main(void)
-{
-	char s[] = "4193 with words";
-	printf("%d", ft_atoi(s));
-}
+// int main(void)
+// {
+// 	char s[] = "42";
+// 	printf("%d", ft_atoi(s));
+// }

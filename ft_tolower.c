@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_tolower(int c)
 {
@@ -20,8 +20,8 @@ int	ft_tolower(int c)
 		return (c);
 }
 
-int main ()
-{
-	int a = 2;
-	printf("%c", (char)ft_tolower(a));
-}
+// int main ()
+// {
+// 	int a = 2;
+// 	printf("%c", (char)ft_tolower(a));
+// }

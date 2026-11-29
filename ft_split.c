@@ -12,10 +12,10 @@
 
 #include "libft.h"
 
-int count_words(char const *str, char c)
+static int	count_words(char const *str, char c)
 {
-	int i;
-	int count;
+	int	i;
+	int	count;
 
 	i = 0;
 	count = 0;
@@ -23,7 +23,7 @@ int count_words(char const *str, char c)
 	{
 		while (str[i] == c)
 			i++;
-		if(str[i])
+		if (str[i])
 		{
 			count++;
 			while (str[i] != c)
@@ -33,10 +33,10 @@ int count_words(char const *str, char c)
 	return (count);
 }
 
-char *get_word(char const *s, int start, int end)
+static char	*get_word(char const *s, int start, int end)
 {
-	char *word;
-	int i;
+	char	*word;
+	int		i;
 
 	i = 0;
 	word = malloc((end - start + 1) * sizeof(char));
@@ -49,12 +49,12 @@ char *get_word(char const *s, int start, int end)
 char	**ft_split(char const *s, char c)
 {
 	int		i;
-	int 	start;
+	int		start;
 	char	**arr;
-	int j;
+	int		j;
 
 	j = 0;
-	arr = malloc((count_words(s, c) + 1)* sizeof(char *));
+	arr = malloc((count_words(s, c) + 1) * sizeof(char *));
 	if (arr == NULL)
 		return (NULL);
 	while (s[i])

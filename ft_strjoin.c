@@ -10,45 +10,39 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdlib.h>
-#include <stdio.h>
+#include "libft.h"
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	int		i;
 	int		j;
+	int		s1_len;
+	int		s2_len;
 	char	*result;
 
 	i = 0;
 	j = 0;
-	while (s1[i])
-		i ++;
-	while (s2[j])
-		j ++;
-	result = malloc ((i + j) * 1);
+	s1_len = ft_strlen(s1);
+	s2_len = ft_strlen(s2);
+	result = malloc ((s1_len + s2_len) + 1);
 	if (result == NULL)
-		return ('\0');
-	i = 0;
+		return (NULL);
 	while (s1[i])
 	{
 		result[i] = s1[i];
 		i ++;
 	}
-	j = 0;
 	while (s2[j])
-	{
-		result[i] = s2[j];
-		i ++;
-		j ++;
-	}
+		result[i ++] = s2[j ++];
+	result[i] = '\0';
 	return (result);
 }
 
-int main (void)
-{
-	char s1[] = "hello";
-	char s2[] = "hi";
-	printf("%s", ft_strjoin(s1, s2));
-	// printf("%d, %d", sizeof(char), sizeof(char*));
-}
+// int main (void)
+// {
+// 	char s1[] = "hello";
+// 	char s2[] = "hi";
+// 	char *result = ft_strjoin(s1, s2);
+// 	printf("%s", result);
+// 	// printf("%ld, %ld", sizeof(char), sizeof(char*));
+// }
