@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 void	ft_putendl_fd(char *s, int fd)
 {
@@ -19,7 +18,7 @@ void	ft_putendl_fd(char *s, int fd)
 	write(fd, "\n", 1);
 }
 
-int main (void)
-{
-	ft_putendl_fd("hello", 1);
-}
+// int main (void)
+// {
+// 	ft_putendl_fd("hello", 1);
+// }

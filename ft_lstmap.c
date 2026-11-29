@@ -18,19 +18,21 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*h;
 	void	*data;
 
-	h = malloc(sizeof(t_list));
-	while (lst->next != NULL)
+	if (!f || !del)
+		return (NULL);
+	h = NULL;
+	while (lst != NULL)
 	{
-		data = f(t->content);
+		data = f(lst->content);
 		t = ft_lstnew(data);
 		if (!t)
 		{
 			del(data);
-			ft_lstclear(&lst, del);
+			ft_lstclear(&h, del);
 			return (NULL);
 		}
 		ft_lstadd_back(&h, t);
-		t = t->next;
 		lst = lst->next;
 	}
+	return (h);
 }

@@ -14,15 +14,13 @@
 
 int	ft_lstsize(t_list *lst)
 {
-	t_list	*temp;
 	int		count;
 
-	temp = lst;
 	count = 0;
-	while (temp != NULL)
+	while (lst != NULL)
 	{
 		count ++;
-		temp = temp->next;
+		lst = lst->next;
 	}
 	return (count);
 }

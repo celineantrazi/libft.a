@@ -10,20 +10,18 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 void	f(unsigned int n, char *c)
 {
-	(void) n;
+	(void)n;
 	if (*c >= 'a' && *c <= 'z')
-		*c -= 32;// c = c - 32; c = -32
+		*c -= 32;
 	else if (*c >= 'A' && *c <= 'Z')
 		*c += 32;
-	else
-		*c = *c;
 }
 
-void	ft_striteri(char *s, void (*f)(unsigned int, char*))
+void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
 	int	i;
 
@@ -35,9 +33,9 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 	}
 }
 
-int main (void)
-{
-	char s[] = "hElLo974#";
-	ft_striteri(s, f);
-	printf("%s", s);
-}
+// int main (void)
+// {
+// 	char s[] = "hElLo974#";
+// 	ft_striteri(s, f);
+// 	printf("%s", s);
+// }

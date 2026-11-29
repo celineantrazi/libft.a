@@ -14,14 +14,11 @@
 
 void	ft_lstiter(t_list *lst, void (*f)(void *))
 {
-	t_list	*temp;
-
-	temp = lst;
-	if (lst == NULL || temp == NULL)
-		return (NULL);
-	while (temp != NULL)
+	if (!lst || !f)
+		return ;
+	while (lst != NULL)
 	{
-		f(temp->content);
-		temp = temp->next;
+		f(lst->content);
+		lst = lst->next;
 	}
 }

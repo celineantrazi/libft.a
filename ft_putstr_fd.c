@@ -10,7 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
+#include "libft.h"
+
 void	ft_putstr_fd(char *s, int fd)
 {
 	int	i;
@@ -18,7 +19,7 @@ void	ft_putstr_fd(char *s, int fd)
 	i = 0;
 	while (s[i])
 	{
-		write (fd, &s[i], 1);
+		ft_putchar_fd(s[i], fd);
 		i ++;
 	}
 }

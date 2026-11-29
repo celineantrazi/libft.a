@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 t_list	*ft_lstnew(void *content)
 {
@@ -20,7 +19,7 @@ t_list	*ft_lstnew(void *content)
 	t = malloc (sizeof(t_list));
 	if (t == NULL)
 		return (NULL);
-	t->content = content;
+	t->	content = content;
 	t->next = NULL;
 	return (t);
 }

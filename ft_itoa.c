@@ -10,59 +10,59 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stdlib.h>
+#include "libft.h"
 
-// int	count_digits(int n)
-// {
-// 	int	digits;
+static int	count_digits(int n)
+{
+	int	digits;
 
-// 	digits = 0;
-// 	while (n != 0 && n != '-')
-// 	{
-// 		n /= 10;
-// 		digits ++;
-// 	}
-// 	return (digits);
-// }
-#include <stdio.h>
+	digits = 0;
+	if (n <= 0)
+		digits++;
+	while (n != 0)
+	{
+		n /= 10;
+		digits++;
+	}
+	return (digits);
+}
 
 char	*ft_itoa(int n)
 {
 	int		digits;
-	int		temp;
+	long	num;
 	char	*result;
 
-	digits = 0;
-	temp = n;
-	if (n == 0)
-		return ("0\0");
-	if (n < 0)
-	{
-		digits++;
-		n = -n;
-	}
-	while (temp != 0)
-	{
-		temp /= 10;
-		digits ++;
-	}
+	digits = count_digits(n);
+	num = n;
+	if (num == 0)
+		return (ft_strdup("0"));
+	if (num < 0)
+		num = -num;
 	result = malloc((digits + 1) * sizeof(char));
 	if (result == NULL)
 		return (NULL);
 	result[digits--] = '\0';
-	while (n != 0)
+	while (num != 0)
 	{
-		result[digits--] = (n % 10) + '0';
-		n = n / 10;
+		result[digits--] = (num % 10) + '0';
+		num = num / 10;
 	}
-	if (digits == 0)
+	if (n < 0)
 		result[0] = '-';
 	return (result);
 }
 
-// int main(void)
+// int	main(void)
 // {
-// 	int n = 12345;
-// 	printf("%s", ft_itoa(n));
+// 	int		n;
+// 	char	*result;
+
+// 	n = 12345;
+// 	result = ft_itoa(n);
+// 	if (result == NULL)
+// 		return (1);
+// 	printf("%s\n", result);
+// 	free(result);
+// 	return (0);
 // }
