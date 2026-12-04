@@ -15,27 +15,25 @@
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
-	size_t	j;
+	size_t	src_len;
 
 	i = 0;
-	j = 0;
-	while (src[j])
-		j++;
+	src_len = ft_strlen(src);
 	if (size == 0)
-		return (j);
+		return (src_len);
 	while (src[i] && i < size - 1)
 	{
 		dst[i] = src[i];
 		i++;
 	}
 	dst[i] = '\0';
-	return (j);
+	return (src_len);
 }
 
-// int main ()
-// {
-// 	char s[] = "hello";
-// 	char d[] = "h";
-// 	printf("%zu\n", ft_strlcpy(d, s, 3));
-// 	printf("%s",d);
-// }
+int main ()
+{
+	char s[] = "hello";
+	char d[3];
+	printf("%zu\n", ft_strlcpy(d, s, 3));
+	printf("%s",d);
+}
