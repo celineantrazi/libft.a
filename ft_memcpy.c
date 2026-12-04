@@ -18,7 +18,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	unsigned char		*d;
 	size_t				i;
 
-	s = (unsigned char *)src;
+	s = (const unsigned char *)src;
 	d = (unsigned char *)dest;
 	i = 0;
 	while (i < n)
@@ -29,10 +29,13 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	return (d);
 }
 
-// int main ()
+// int	main(void)
 // {
-// 	char s[] = "bonjour";
-// 	char d[] = "hello";
-// 	char *r = ft_memcpy(d, s, 6);
+// 	const char	*s = "bonjour";
+// 	char		d[8];
+// 	char		*r;
+
+// 	r = ft_memcpy(d, s, 8);
 // 	printf("%s", r);
+// 	return (0);
 // }
