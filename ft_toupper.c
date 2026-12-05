@@ -22,7 +22,7 @@ int	ft_toupper(int c)
 
 // int main ()
 // {
-// 	int a = 7;
+// 	int a = 'a';
 // 	printf("%d", a);
 // 	printf("%d", ft_toupper(a));
 // 	int b = ft_toupper(a);

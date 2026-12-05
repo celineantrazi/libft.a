@@ -20,8 +20,10 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	src_len;
 
 	i = 0;
-	dst_len = ft_strlen(dst);
+	dst_len = 0;
 	src_len = ft_strlen(src);
+	while (dst_len < size && dst[dst_len])
+		dst_len ++;
 	j = dst_len;
 	if (size <= dst_len)
 		return (size + src_len);
@@ -39,5 +41,6 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 // {
 // 	char d[10] = "hello";
 // 	char s[] = "hi";
-// 	printf("%ld", ft_strlcat(d, s, 2));
+// 	printf("%ld\n", ft_strlcat(d, s, 7));
+// 	printf("%s\n", d);
 // }

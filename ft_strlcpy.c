@@ -30,10 +30,10 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	return (src_len);
 }
 
-int main ()
-{
-	char s[] = "hello";
-	char d[3];
-	printf("%zu\n", ft_strlcpy(d, s, 3));
-	printf("%s",d);
-}
+// int main ()
+// {
+// 	char s[] = "hello";
+// 	char d[3];
+// 	printf("%zu\n", ft_strlcpy(d, s, 3));
+// 	printf("%s",d);
+// }
