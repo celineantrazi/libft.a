@@ -18,12 +18,12 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	j;
 
 	i = 0;
-	if (!little || little[0] == '\0')
+	if (little[0] == '\0')
 		return ((char *)big);
-	while (big[i] && i < len)
+	while (i < len && big[i])
 	{
 		j = 0;
-		while (little[j] && i + j < len
+		while (j < len - i && little[j]
 			&& big[i + j] == little[j])
 			j++;
 		if (little[j] == '\0')
@@ -39,6 +39,6 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 // 	const char *smallstring = "Baz";
 // 	char *ptr;
 
-// 	ptr = ft_strnstr(largestring, smallstring, 6);
+// 	ptr = ft_strnstr(largestring, smallstring, 7);
 // 	printf("%s", ptr);
 // }

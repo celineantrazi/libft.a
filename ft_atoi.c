@@ -23,12 +23,12 @@ int	ft_atoi(const char *str)
 	result = 0;
 	while (str[i] == ' ' || str[i] == '\f' || str[i] == '\r'
 		|| str[i] == '\n' || str[i] == '\t' || str[i] == '\v')
-		i++;
+		i ++;
 	if (str[i] == '+' || str[i] == '-')
 	{
 		if (str[i] == '-')
 			sign = -1;
-		i++;
+		i ++;
 	}
 	while (str[i] >= '0' && str[i] <= '9')
 	{
@@ -41,6 +41,6 @@ int	ft_atoi(const char *str)
 
 // int main(void)
 // {
-// 	char s[] = "42";
+// 	char s[] = "--42";
 // 	printf("%d", ft_atoi(s));
 // }

@@ -25,7 +25,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	i = 0;
 	while (i < nmemb * size)
 	{
-		array[i] = '\0';
+		array[i] = 0;
 		i ++;
 	}
 	return (array);
