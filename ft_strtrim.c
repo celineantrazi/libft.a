@@ -55,12 +55,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	return (trimmed);
 }
 
-// int main (void)
-// {
-// 	char s[] = "ababaaaMy name is Simonbbaaabba";
-// 	char set[] = "a b";
-// 	// char * s2 = s;
-// 	// printf("%p\n", &s);
-// 	// printf("%p", s2);
-// 	printf("%s", ft_strtrim(s, set));
-// }
+int main (void)
+{
+	char s[] = "ababaaaMy name is Simonbbaaabba";
+	char set[] = "a b";
+	char * s2 = s;
+	printf("%p\n", &s);
+	printf("%p", s2);
+	printf("%s", ft_strtrim(s, set));
+}
