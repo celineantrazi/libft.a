@@ -14,11 +14,11 @@
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
-	int		i;
-	int		j;
-	int		s1_len;
-	int		s2_len;
-	char	*result;
+	size_t		i;
+	size_t		j;
+	size_t		s1_len;
+	size_t		s2_len;
+	char		*result;
 
 	i = 0;
 	j = 0;

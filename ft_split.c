@@ -12,8 +12,6 @@
 
 #include "libft.h"
 
-#include "libft.h"
-
 static int	count_words(char const *str, char c)
 {
 	int	i;
@@ -24,12 +22,12 @@ static int	count_words(char const *str, char c)
 	while (str[i])
 	{
 		while (str[i] && str[i] == c)
-			i++;
+			i ++;
 		if (str[i])
 		{
-			count++;
+			count ++;
 			while (str[i] && str[i] != c)
-				i++;
+				i ++;
 		}
 	}
 	return (count);
@@ -97,16 +95,16 @@ char	**ft_split(char const *s, char c)
 	return (arr);
 }
 
-// int main (void)
-// {
-// 	int i = 0;
-// 	char s[] = "hellos my name is suzy";
-// 	char ** a = ft_split(s, 's');
-// 	while (a[i])
-// 	{
-//     printf("%s\n", a[i]);
-// 	free(a[i]);
-//     i++;
-// 	}
-// 	free (a);
-// }
+int main (void)
+{
+	int i = 0;
+	char s[] = "hellos my name is suzy";
+	char ** a = ft_split(s, 's');
+	while (a[i])
+	{
+    printf("%s\n", a[i]);
+	free(a[i]);
+    i++;
+	}
+	free (a);
+}

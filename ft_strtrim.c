@@ -28,24 +28,24 @@ static int	char_found(char c, char const *set)
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	int		i;
-	int		j;
-	int		k;
-	int		s1_len;
-	char	*trimmed;
+	size_t		i;
+	size_t		j;
+	size_t		k;
+	char		*trimmed;
 
 	i = 0;
 	k = 0;
-	s1_len = ft_strlen(s1);
+	if (s1 == NULL || set == NULL)
+		return (NULL);
 	while (char_found(s1[i], set))
 		i ++;
-	j = s1_len - 1;
-	while (j >= i && char_found(s1[j], set))
+	j = ft_strlen(s1);
+	while (j > i && char_found(s1[j - 1], set))
 		j --;
-	trimmed = malloc ((j - i) + 2);
+	trimmed = malloc ((j - i) + 1);
 	if (trimmed == NULL)
 		return (NULL);
-	while (i <= j)
+	while (i < j)
 	{
 		trimmed[k] = s1[i];
 		i ++;
@@ -55,12 +55,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	return (trimmed);
 }
 
-int main (void)
-{
-	char s[] = "ababaaaMy name is Simonbbaaabba";
-	char set[] = "a b";
-	char * s2 = s;
-	printf("%p\n", &s);
-	printf("%p", s2);
-	printf("%s", ft_strtrim(s, set));
-}
+// int main (void)
+// {
+// 	char s[] = "ababaaaMy name is Simonbbaaabba";
+// 	char set[] = "a b";
+// 	char * s2 = s;
+// 	printf("%p\n", &s);
+// 	printf("%p\n", s2);
+// 	printf("%s", ft_strtrim(s, set));
+// }
