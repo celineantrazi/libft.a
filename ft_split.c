@@ -95,16 +95,16 @@ char	**ft_split(char const *s, char c)
 	return (arr);
 }
 
-int main (void)
-{
-	int i = 0;
-	char s[] = "hellos my name is suzy";
-	char ** a = ft_split(s, 's');
-	while (a[i])
-	{
-    printf("%s\n", a[i]);
-	free(a[i]);
-    i++;
-	}
-	free (a);
-}
+// int main (void)
+// {
+// 	int i = 0;
+// 	char s[] = "hellos my name is suzy";
+// 	char ** a = ft_split(s, 's');
+// 	while (a[i])
+// 	{
+//     printf("%s\n", a[i]);
+// 	free(a[i]);
+//     i++;
+// 	}
+// 	free (a);
+// }

@@ -21,15 +21,14 @@ char	f(unsigned int n, char c)
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	int		i;
+	size_t	s_len;
 	char	*new;
 
 	i = 0;
-	while (s[i])
-		i ++;
-	new = malloc ((i + 1) * sizeof(char));
+	s_len = ft_strlen(s);
+	new = malloc ((s_len + 1) * sizeof(char));
 	if (new == NULL)
 		return (NULL);
-	i = 0;
 	while (s[i])
 	{
 		new[i] = f(i, s[i]);

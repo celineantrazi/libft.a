@@ -17,7 +17,7 @@ static int	count_digits(int n)
 	int	digits;
 
 	digits = 0;
-	if (n <= 0)
+	if (n < 0)
 		digits++;
 	while (n != 0)
 	{
@@ -33,10 +33,10 @@ char	*ft_itoa(int n)
 	long	num;
 	char	*result;
 
-	digits = count_digits(n);
 	num = n;
 	if (num == 0)
 		return (ft_strdup("0"));
+	digits = count_digits(n);
 	if (num < 0)
 		num = -num;
 	result = malloc((digits + 1) * sizeof(char));
@@ -58,7 +58,7 @@ char	*ft_itoa(int n)
 // 	int		n;
 // 	char	*result;
 
-// 	n = 12345;
+// 	n = - 12345;
 // 	result = ft_itoa(n);
 // 	if (result == NULL)
 // 		return (1);
