@@ -12,14 +12,14 @@
 
 #include "libft.h"
 
-void	f(unsigned int n, char *c)
-{
-	(void)n;
-	if (*c >= 'a' && *c <= 'z')
-		*c -= 32;
-	else if (*c >= 'A' && *c <= 'Z')
-		*c += 32;
-}
+// static void	f(unsigned int n, char *c)
+// {
+// 	(void)n;
+// 	if (*c >= 'a' && *c <= 'z')
+// 		*c -= 32;
+// 	else if (*c >= 'A' && *c <= 'Z')
+// 		*c += 32;
+// }
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {

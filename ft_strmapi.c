@@ -12,18 +12,20 @@
 
 #include "libft.h"
 
-char	f(unsigned int n, char c)
-{
-	(void) n;
-	return (ft_toupper(c));
-}
+// static char	f(unsigned int n, char c)
+// {
+// 	(void) n;
+// 	return (ft_toupper(c));
+// }
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	int		i;
+	size_t	i;
 	size_t	s_len;
 	char	*new;
 
+	if (s == NULL || f == NULL)
+		return (NULL);
 	i = 0;
 	s_len = ft_strlen(s);
 	new = malloc ((s_len + 1) * sizeof(char));
