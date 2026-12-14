@@ -6,7 +6,7 @@
 /*   By: cantrazi <cantrazi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 10:13:00 by cantrazi          #+#    #+#             */
-/*   Updated: 2026/11/16 13:32:37 by cantrazi         ###   ########.fr       */
+/*   Updated: 2026/12/14 17:09:40 by cantrazi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,16 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	char	*array;
-	size_t	i;
+	void	*array;
 
-	if (nmemb == 0 || size == 0)
+	if (nmemb <= 0 || size <= 0)
+		return (ft_strdup("\0"));
+	if (size <= 0 || nmemb > SIZE_MAX / size)
 		return (NULL);
 	array = malloc(nmemb * size);
 	if (array == NULL)
 		return (NULL);
-	i = 0;
-	while (i < nmemb * size)
-	{
-		array[i] = 0;
-		i ++;
-	}
+	ft_bzero(array, nmemb * size);
 	return (array);
 }
 
